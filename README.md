@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0220-contains-duplicate-iii) |
+| [0221-maximal-square](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0238-product-of-array-except-self) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0221-maximal-square) |
 | [0840-magic-squares-in-grid](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0840-magic-squares-in-grid) |
 ## Backtracking
 |  |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0198-house-robber) |
+| [0221-maximal-square](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0221-maximal-square) |
 | [0313-super-ugly-number](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0313-super-ugly-number) |
 | [0368-largest-divisible-subset](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0368-largest-divisible-subset) |
 | [0396-rotate-function](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0396-rotate-function) |
