@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0119-pascals-triangle-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0085-maximal-rectangle) |
+| [0119-pascals-triangle-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AdityaDev-17/LeetCode-Python/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
